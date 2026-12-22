@@ -1,0 +1,16 @@
+services:
+  surrealdb:
+    image: surrealdb/surrealdb:v4.1.0
+    user: root
+    command: start --user root --pass ${SURREAL_PASS} surrealkv:/mydata/bench.db
+    ports:
+      - "8000:8000"
+    volumes:
+      - surreal-data:/mydata
+    environment:
+      SURREAL_DATASTORE_SYNC_DATA: every
+    cpus: 2
+    mem_limit: 4g
+
+volumes:
+  surreal-data:
