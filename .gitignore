@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Proyek kelompok 19
+.env
+data/*.csv
+data/*.json
+data/*.parquet
