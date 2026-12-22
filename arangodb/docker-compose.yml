@@ -1,0 +1,26 @@
+
+services:
+  arangodb:
+    image: arangodb:3.12.15
+
+    environment:
+      ARANGO_ROOT_PASSWORD: ${ARANGO_ROOT_PASSWORD:?Password required}
+
+    command:
+      - "--rocksdb.block-cache-size=1073741824"
+      - "--rocksdb.enforce-block-cache-size-limit=true"
+      - "--vector-index=true"
+
+    ports:
+      - "127.0.0.1:8529:8529"
+
+    volumes:
+      - arango-data:/var/lib/arangodb3
+      - arango-apps:/var/lib/arangodb3-apps
+
+    cpus: 2
+    mem_limit: 4g
+
+volumes:
+  arango-data:
+  arango-apps:
