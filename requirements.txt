@@ -3,3 +3,4 @@ python-arango
 numpy
 pandas
 matplotlib
+python-dotenv
