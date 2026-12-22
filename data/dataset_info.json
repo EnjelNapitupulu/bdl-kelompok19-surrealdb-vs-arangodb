@@ -1,0 +1,22 @@
+{
+  "source": "AG News (Hugging Face), split train",
+  "n_records": 120000,
+  "n_queries": 1000,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "seed": 42,
+  "top_k": 10,
+  "embedding_time_s": 2029.9,
+  "label_counts": {
+    "Business": 30000,
+    "Sci/Tech": 30000,
+    "Sports": 30000,
+    "World": 30000
+  },
+  "text_length_mean": 236.477525,
+  "text_length_median": 232.0,
+  "file_sizes_mb": {
+    "ag_news_meta.csv": 29.7,
+    "ag_news_embeddings.npy": 175.8
+  }
+}
