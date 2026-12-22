@@ -14,7 +14,18 @@ Kelompok 19
 (isi setelah eksperimen: CPU, RAM, OS, versi Docker, versi database)
 
 ## Cara Menjalankan
-(diisi setelah skrip benchmark dibuat)
+### SurrealDB (PowerShell, dari root repo)
+Buat file `surrealdb/.env` berisi `SURREAL_PASS=...` (jangan di-commit).
+Dataset harus sudah ada di folder `data/`.
+
+```
+py -m pip install -r requirements.txt
+cd surrealdb
+docker compose -p benchmark-surrealdb up -d
+cd ..
+$env:SURREAL_PASS = "isi-password-di-.env"
+py -m benchmarks.run_benchmark --db surrealdb --repeats 3
+```
 
 ## Struktur Folder
 - `data/` dataset dan skrip persiapan
