@@ -15,7 +15,7 @@ class SurrealAdapter(DBAdapter):
     volume_name = "bdl-surreal-data"
 
     def connect(self):
-        self.db = Surreal("ws://localhost:8000")
+        self.db = Surreal("ws://localhost:8000", timeout=None)
         self.db.signin({"username": "root", "password": os.environ["SURREAL_PASS"]})
         self.db.use("bench", "bench")
 
