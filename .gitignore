@@ -229,3 +229,5 @@ data/*.json
 data/*.parquet
 data/*.npy
 !data/dataset_info.json
+data/*.zip
+*.zip
