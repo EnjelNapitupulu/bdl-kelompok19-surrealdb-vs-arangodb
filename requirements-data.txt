@@ -1,0 +1,5 @@
+# Hanya untuk data/prepare_dataset.py (butuh PyTorch, cukup dijalankan satu orang)
+datasets
+sentence-transformers
+numpy
+pandas
