@@ -227,3 +227,5 @@ __marimo__/
 data/*.csv
 data/*.json
 data/*.parquet
+data/*.npy
+!data/dataset_info.json
