@@ -1,6 +1,7 @@
 services:
   surrealdb:
     image: surrealdb/surrealdb:v4.1.0
+    container_name: bdl-surrealdb
     user: root
     command: start --user root --pass ${SURREAL_PASS} surrealkv:/mydata/bench.db
     ports:
@@ -14,3 +15,4 @@ services:
 
 volumes:
   surreal-data:
+    name: bdl-surreal-data
